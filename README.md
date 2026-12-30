@@ -4,7 +4,7 @@ An immersive, NASA-inspired space exploration experience built as a real working
 instrument panel — not a static landing page. Every feed is live, every simulation
 computes real physics, and every fallback is honestly labeled.
 
-![stack](https://img.shields.io/badge/Next.js%2016-App%20Router-0b3d91) ![three](https://img.shields.io/badge/React%20Three%20Fiber-9-1c2b4d) ![ts](https://img.shields.io/badge/TypeScript-strict-1c2b4d)
+![stack](https://img.shields.io/badge/Next.js%2016-App%20Router-0b3d91) ![three](https://img.shields.io/badge/React%20Three%20Fiber-9-1c2b4d) ![ts](https://img.shields.io/badge/TypeScript-strict-1c2b4d) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 ## The observation decks
 
@@ -83,3 +83,11 @@ Imagery courtesy NASA/JPL-Caltech, ESA and partner institutions. Planet
 textures © Solar System Scope (CC BY 4.0). Earth maps derived from NASA Blue
 Marble. **Not affiliated with NASA or any space agency.** Built as an
 independent, educational observatory.
+
+## Contributing
+
+Issues and pull requests are welcome. Please keep changes focused and describe what you changed and how you verified it.
+
+## License
+
+Released under the [MIT License](./LICENSE) © 2026 Farzad Taherzade.
